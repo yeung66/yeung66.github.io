@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>YeungYeah's Context</title><link>https://scottyeung.top/</link><description>热爱折腾代码与工具，偶尔在焦虑中寻找平衡。
-这里没有标准答案，只有关于技术、阅读与生活感悟的真实上下文。</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>zh-CN</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Fri, 04 Dec 2026 11:50:56 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/atom.xml"/><item><title>共享记忆，最后还是落回了文档</title><link>https://scottyeung.top/2026/doc-based-ai-memory/</link><guid isPermaLink="true">https://scottyeung.top/2026/doc-based-ai-memory/</guid><pubDate>Wed, 14 Oct 2026 19:00:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>上次写了篇&lt;a href="https://scottyeung.top/2026/shared-agent-memory/">给所有 Agent 加一层共享记忆&lt;/a>，当时还挺期待几个 Agent 共用一层 Nowledge Mem 会是什么效果。结果用了一段时间，还是放弃了，最后又绕回了比较土的办法，就是写文档、搭个知识库，感觉反而更方便一些。&lt;/p>
+这里没有标准答案，只有关于技术、阅读与生活感悟的真实上下文。</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>zh-CN</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Fri, 04 Dec 2026 12:36:50 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/atom.xml"/><item><title>修复 Hugo 博客文章修改日期全被 CI 刷新的问题</title><link>https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/</link><guid isPermaLink="true">https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/</guid><pubDate>Fri, 04 Dec 2026 19:50:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>今天看自己博客的时候，突然发现一个奇怪的现象：文章的最后修改日期好像全变成了 &lt;code>2026.10.27&lt;/code>。印象里那天并没有做过什么批量修改，懒得自己翻配置，就直接丢给 AI 去查原因、顺便帮忙修一下。&lt;/p>
+&lt;h2 id="原因和修复">原因和修复&lt;/h2>
+&lt;p>AI 查完配置和部署历史，很快给出了结论。&lt;/p>
+&lt;p>问题出在 &lt;code>config.toml&lt;/code> 里一直沿用的默认配置：&lt;code>lastmod&lt;/code> 的取值顺序是 &lt;code>[&amp;quot;lastmod&amp;quot;, &amp;quot;:git&amp;quot;, &amp;quot;:fileModTime&amp;quot;, &amp;quot;:default&amp;quot;]&lt;/code>，但 &lt;code>enableGitInfo&lt;/code> 一直关着（&lt;code>false&lt;/code>）。我的文章又都没手写 &lt;code>lastmod&lt;/code>，Hugo 跳过 &lt;code>:git&lt;/code> 之后，就直接去读文件的系统修改时间 &lt;code>:fileModTime&lt;/code> 了。&lt;/p>
+&lt;p>放到 GitHub Actions 上，每次 push 都会新起一台虚拟机重新检出整个仓库，Git 不保存文件 &lt;code>mtime&lt;/code>，所有 &lt;code>.md&lt;/code> 的修改时间就全成了当次构建的时间。10 月 27 日那天我只改了两行 Waline 主题代码、发了一次部署，结果顺带着把全站所有文章的修改时间都刷成了 10 月 27 日。&lt;/p>
+&lt;p>修复本身倒很简单，直接让 AI 改了两处就提交部署了：&lt;/p>
+&lt;ol>
+&lt;li>在 &lt;code>config.toml&lt;/code> 里开启 &lt;code>enableGitInfo = true&lt;/code>，并把 &lt;code>lastmod&lt;/code> 里的 &lt;code>:fileModTime&lt;/code> 去掉，直接按源码仓库的 Git 提交记录算修改时间；&lt;/li>
+&lt;li>在 &lt;code>.github/workflows/actions.yaml&lt;/code> 的构建前加上 &lt;code>git config core.quotepath false&lt;/code>，避免 Git 转义中文路径导致早年那批中文文件名的文章读不到 Git 历史。&lt;/li>
+&lt;/ol>
+&lt;p>跑完 CI 之后，文章的修改日期也就自动从 Git 历史里恢复回来了。&lt;/p>
+&lt;h2 id="一点小感慨">一点小感慨&lt;/h2>
+&lt;p>有意思的是，最开始我还非常笃定，觉得以前线上肯定不是这样的，一直都是没改文章就不变、改了哪篇才变哪篇。结果 AI 直接拉了线上部署仓库的历史出来对照，才发现其实从 2021 年 7 月切到 GitHub Actions 部署的第一天起，就一直是全站跟着构建时间刷新了——只有切 CI 之前的本地部署，以及平时本地预览的时候才是准的。&lt;/p>
+&lt;p>一个挂在首页明面上的小问题，就这么悄无声息地存在了五年。说起来也不知道为什么之前一直没注意到，大概平时发完新文章也只是随便扫一眼，从来没有真正认真去看过吧。很多东西都是这样，一直以为它是对的，直到某一天突然多看了一眼，才发现早就一直是错的。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/Hugo/">Hugo</category><category domain="https://scottyeung.top/tags/%E5%8D%9A%E5%AE%A2/">博客</category><category domain="https://scottyeung.top/tags/%E6%8A%98%E8%85%BE/">折腾</category><category domain="https://scottyeung.top/tags/%E8%AE%B0%E5%BD%95/">记录</category></item><item><title>共享记忆，最后还是落回了文档</title><link>https://scottyeung.top/2026/doc-based-ai-memory/</link><guid isPermaLink="true">https://scottyeung.top/2026/doc-based-ai-memory/</guid><pubDate>Wed, 14 Oct 2026 19:00:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>上次写了篇&lt;a href="https://scottyeung.top/2026/shared-agent-memory/">给所有 Agent 加一层共享记忆&lt;/a>，当时还挺期待几个 Agent 共用一层 Nowledge Mem 会是什么效果。结果用了一段时间，还是放弃了，最后又绕回了比较土的办法，就是写文档、搭个知识库，感觉反而更方便一些。&lt;/p>
 &lt;h2 id="nowledge-mem-没用起来">Nowledge Mem 没用起来&lt;/h2>
 &lt;p>Nowledge Mem 的思路其实是没问题的，每次对话前先去查一下 Memory，执行完再把内容写回去，专门搞一层来管记忆。但实际用下来，经常断连，有时候 hook 根本没生效，说好的自动写入也没怎么写，基本上没感觉到有什么效果。而且整个东西有点重，每轮对话都要先查再写，对话节奏被拖慢了，任务跑起来也慢。用着用着就觉得没必要了，干脆卸掉。&lt;/p>
 &lt;p>卸掉之后问题还在，还是得找个办法。想了想，其实工作上一直在用的办法就挺好使的。&lt;/p>
@@ -237,50 +250,4 @@
 &lt;p>但当你需要频繁做这件事时，一个专门的小工具会更高效。&lt;/p>
 &lt;p>而且，用 Rust 写个 TUI 的体验本身也很不错。&lt;br>
 在 AI 的加持下，从想法到可用版本几乎没有门槛。&lt;/p>
-&lt;p>既然能提效，又几乎不费劲，那为什么不用一个小工具呢？&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category><category domain="https://scottyeung.top/tags/Rust/">Rust</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category></item><item><title>从打字到动嘴：我的语音输入踩坑与探索</title><link>https://scottyeung.top/2026/voice-input-experience/</link><guid isPermaLink="true">https://scottyeung.top/2026/voice-input-experience/</guid><pubDate>Tue, 24 Feb 2026 15:52:18 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>春节假期刷了不少关于语音输入的帖子，这颗安利我吃下了，决定更进一步拥抱 AI，看看能不能把效率和生产力拉满。&lt;/p>
-&lt;p>于是，我开始试用各种语音输入软件，强迫自己将日常输入场景切换到“动嘴”模式。目前的这套工作流主要是：使用 &lt;strong>“闪电说”&lt;/strong> 配合 &lt;strong>“豆包”&lt;/strong> 或 &lt;strong>“通义千问”&lt;/strong> 的流式语音模型进行识别转写。&lt;/p>
-&lt;p>针对不同的输出需求，我的处理方式如下：&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>大段文字&lt;/strong>：我在 Gemini 中自定义了一个 Gem，将转写后的“生肉”扔给它，让它帮忙去除口语废话、修正错词。之后，我会再人工过一遍。&lt;/li>
-&lt;li>&lt;strong>短句/碎片想法&lt;/strong>：通常直接手动修改。&lt;/li>
-&lt;/ul>
-&lt;p>目前的结论是：&lt;strong>输入准确率尚可，但距离真正的“生产力自由”还有很长的路要走。&lt;/strong> 甚至在很多场景下，它处于“不可用”或“不好用”的状态。当然，这可能是我用的工具还不够强，或者我的姿势不对。&lt;/p>
-&lt;p>试用至今，我有以下几点比较强烈的“劝退”体验：&lt;/p>
-&lt;h3 id="1-场景洁癖不仅挑环境还挑人">1. 场景洁癖：不仅挑环境，还挑人&lt;/h3>
-&lt;p>语音输入非常“娇气”。如果环境嘈杂，或者背景里有视频播放的声音，它会把所有杂音一股脑收录进去，直接导致识别翻车。&lt;/p>
-&lt;p>此外，&lt;strong>社交尴尬症&lt;/strong>也是一大障碍。在户外或公共场合对着手机自言自语，既涉及隐私，又容易打扰别人。相比之下，默默打字才是最得体的选择。目前看来，语音输入几乎只能限制在“独自在家”或“私人房间”这种绝对无人干扰的舒适区。&lt;/p>
-&lt;h3 id="2-识别准确率离所想即所得还差口气">2. 识别准确率：离“所想即所得”还差口气&lt;/h3>
-&lt;p>即便接入了强大的大模型，识别率依然没能达到让我完全放心的程度。&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>中英混输&lt;/strong>是重灾区。&lt;/li>
-&lt;li>&lt;strong>专有名词&lt;/strong>（人名、地名）经常张冠李戴。&lt;/li>
-&lt;/ul>
-&lt;p>这意味着即使“输入”快了，我后期还得花大量时间去用 AI 二次加工，或者手动“捉虫”确认，省下的时间又被消耗掉了。&lt;/p>
-&lt;h3 id="3-废话文学与-ai-的过度加戏">3. “废话文学”与 AI 的过度加戏&lt;/h3>
-&lt;p>语音输入的本质决定了它带有浓重的口语特征。说话时的思考停顿、逻辑跳跃、口误，软件都会照单全收。不像打字时，我们在落指前脑子里已经过了一遍逻辑。&lt;/p>
-&lt;p>虽然可以用大模型来“洗稿”，但这本身也是个折腾过程。以“闪电说”为例，它提供了一个基于大模型的原生文本润色功能。但在实际体验中，这个 AI 表现得 &lt;strong>“过分积极”&lt;/strong> 了。&lt;/p>
-&lt;p>举个例子：&lt;/p>
-&lt;blockquote>
-&lt;p>我原本只是想转写一句：“我想让你做某些事情，排查某个问题。”
-结果 AI 自作主张，帮我把“具体的排查步骤”全给脑补并写出来了！&lt;/p>
-&lt;/blockquote>
-&lt;p>这种“无中生有”的&lt;strong>幻觉&lt;/strong>让我无法接受。&lt;/p>
-&lt;ul>
-&lt;li>后来我尝试修改提示词（Prompt），强调“绝对不能添加或删减内容”，虽然有好转，但它依然无法 100% 忠实于原话。&lt;/li>
-&lt;li>更由于是封装好的功能，我无法看到它到底改了哪里（没有 Diff 对比），也无法微调参数，导致这个功能显得十分鸡肋。&lt;/li>
-&lt;/ul>
-&lt;h3 id="4-缺乏流式的安全感">4. 缺乏“流式”的安全感&lt;/h3>
-&lt;p>尽管底层的模型是流式的，但软件交互却不支持流式上屏。
-这导致我必须说完一大段话，才能看到最终结果。这过程就像 &lt;strong>“开盲盒”&lt;/strong>——如果开头就识别错了，我无法像打字那样及时发现并纠正，只能硬着头皮说完，最后面对一堆乱码更是崩溃。&lt;/p>
-&lt;hr>
-&lt;h3 id="总结痛并快乐着">总结：痛并快乐着&lt;/h3>
-&lt;p>尽管吐槽了这么多，但必须承认：&lt;strong>在特定条件下，效率提升是碾压级的。&lt;/strong>&lt;/p>
-&lt;p>今天我尝试用 OneNote 记录春节复盘，输出了 1000 多字。如果是手打，至少需要 30-40 分钟，但通过语音口述，&lt;strong>仅仅用了十来分钟&lt;/strong>。这种速度上的快感，确实让人欲罢不能。&lt;/p>
-&lt;p>上述问题中：&lt;/p>
-&lt;ul>
-&lt;li>&lt;strong>识别、交互、过度加工&lt;/strong>：本质上是软件和模型不够成熟，未来随着技术迭代，理论上都能解决（比如声纹识别技术成熟后，就能只听主人的声音，过滤背景音）。&lt;/li>
-&lt;li>&lt;strong>环境限制&lt;/strong>：这是物理规律，就像发微信语音一样，得看场合。&lt;/li>
-&lt;/ul>
-&lt;p>在这个大模型时代，我越来越觉得 &lt;strong>“内容”本身比“输入的完美度”更重要&lt;/strong>。
-只要能把核心想法快速抛出来，语法、错字、润色完全可以交给 AI 兜底。特别是在写日记、周记这种不需要高强度逻辑构建的场景下，语音输入简直是神器。&lt;/p>
-&lt;p>未来一段时间，我预计还会继续“死磕”这套工作流。如果大家有更好的方案，或者正在用什么顺手的语音输入神器，欢迎在评论区给我种草！&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category><category domain="https://scottyeung.top/tags/%E5%90%90%E6%A7%BD/">吐槽</category><category domain="https://scottyeung.top/tags/%E8%BE%93%E5%85%A5%E6%B3%95/">输入法</category><category domain="https://scottyeung.top/tags/%E4%BA%A7%E5%93%81/">产品</category></item></channel></rss>
+&lt;p>既然能提效，又几乎不费劲，那为什么不用一个小工具呢？&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category><category domain="https://scottyeung.top/tags/Rust/">Rust</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category></item></channel></rss>
