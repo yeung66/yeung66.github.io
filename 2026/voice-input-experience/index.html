@@ -1,5 +1,5 @@
 <!doctype html><html lang=zh-CN><head prefix="og: http://ogp.me/ns# article: http://ogp.me/ns/article#"><meta charset=UTF-8><meta name=generator content="Hugo 0.122.0"><meta name=theme-color content="#fff"><meta name=viewport content="width=device-width,initial-scale=1"><meta name=format-detection content="telephone=no, date=no, address=no, email=no"><meta http-equiv=Cache-Control content="no-transform"><meta http-equiv=Cache-Control content="no-siteapp"><title>从打字到动嘴：我的语音输入踩坑与探索 | YeungYeah's Context</title>
-<link rel=stylesheet href=/css/meme.min.9d6bf67ebffdbb901cef114076837a785c0a7871adbe28786b88d1792bceb49d.css><script src=/js/meme.min.cefb8177909b770b6e915ff8554d7592186566bd53879b64562d7aac24845707.js></script><link rel=stylesheet href=/fonts/google-fonts.css media=print onload='this.media="all"'><noscript><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,700&amp;family=Noto+Serif+SC:wght@400;500;700&amp;family=Source+Code+Pro:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap"></noscript><meta name=author content="YeungYeah"><meta name=description content="春节假期刷了不少关于语音输入的帖子，这颗安利我吃下了，决定更进一步拥抱 AI，看看能不能把效率和生产力拉满。
+<link rel=stylesheet href=/css/meme.min.9d6bf67ebffdbb901cef114076837a785c0a7871adbe28786b88d1792bceb49d.css><script src=/js/meme.min.e4da9a563445ef4e1f5d4ce56728c279787d74d2acd45de41a63e70d3f837465.js></script><link rel=stylesheet href=/fonts/google-fonts.css media=print onload='this.media="all"'><noscript><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,700&amp;family=Noto+Serif+SC:wght@400;500;700&amp;family=Source+Code+Pro:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap"></noscript><meta name=author content="YeungYeah"><meta name=description content="春节假期刷了不少关于语音输入的帖子，这颗安利我吃下了，决定更进一步拥抱 AI，看看能不能把效率和生产力拉满。
 于是，我开始试用各种语音输入软件，强迫自己将日常输入场景切换到“动嘴”模式。目前的这套工作流主要是：使用 “闪电说” 配合 “豆包” 或 “通义千问” 的流式语音模型进行识别转写。
 针对不同的输出需求，我的处理方式如下：
 大段文字：我在 Gemini 中自定义了一个 Gem，将转写后的“生肉”扔给它，让它帮忙去除口语废话、修正错词。之后，我会再人工过一遍。 短句/碎片想法：通常直接手动修改。 目前的结论是：输入准确率尚可，但距离真正的“生产力自由”还有很长的路要走。 甚至在很多场景下，它处于“不可用”或“不好用”的状态。当然，这可能是我用的工具还不够强，或者我的姿势不对。……
@@ -26,13 +26,6 @@ illegal mirrors.
     const lang = "zh-cn";
     const panel = document.getElementById('wcomments');
 
-    
-    
-    import('https://unpkg.com/@waline/client@3.16.3/dist/pageview.js')
-        .then(({ pageviewCount }) => pageviewCount({ serverURL }))
-        .catch(console.error);
-    
-
     window.loadComments = async function () {
         const css = document.createElement('link');
         css.rel = 'stylesheet';
@@ -51,7 +44,7 @@ illegal mirrors.
             init({
                 el: '#wcomments', serverURL, lang,
                 placeholder: "欢迎来留言~",
-                pageview: false,
+                pageview:  true ,
                 comment:  true ,
                 meta: ["nick","mail","link"],
                 requiredMeta: ["nick","mail"],

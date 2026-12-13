@@ -1,5 +1,5 @@
 <!doctype html><html lang=zh-CN><head prefix="og: http://ogp.me/ns# article: http://ogp.me/ns/article#"><meta charset=UTF-8><meta name=generator content="Hugo 0.122.0"><meta name=theme-color content="#fff"><meta name=viewport content="width=device-width,initial-scale=1"><meta name=format-detection content="telephone=no, date=no, address=no, email=no"><meta http-equiv=Cache-Control content="no-transform"><meta http-equiv=Cache-Control content="no-siteapp"><title>Some Notes About SQLAlchemy | YeungYeah's Context</title>
-<link rel=stylesheet href=/css/meme.min.9d6bf67ebffdbb901cef114076837a785c0a7871adbe28786b88d1792bceb49d.css><script src=/js/meme.min.cefb8177909b770b6e915ff8554d7592186566bd53879b64562d7aac24845707.js></script><link rel=stylesheet href=/fonts/google-fonts.css media=print onload='this.media="all"'><noscript><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,700&amp;family=Noto+Serif+SC:wght@400;500;700&amp;family=Source+Code+Pro:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap"></noscript><meta name=author content="YeungYeah"><meta name=description content="近期在收集处理大量的数据，通常是把 XML/文本格式的数据转为关系型，结构化的的数据，能够方便导出直接进行分析，尤其是导出能直接被 pandas 分析的格式（csv/json）。因此需要使用一个在 Python 下的 mysql 处理库，既然找了处理库，也干脆一步到位，直接选一个支持 ORM 的库。于是，就选择了 SQLAlchemy。用了一段时间后，写个记录来记下这段时间用到的常用的东西。
+<link rel=stylesheet href=/css/meme.min.9d6bf67ebffdbb901cef114076837a785c0a7871adbe28786b88d1792bceb49d.css><script src=/js/meme.min.e4da9a563445ef4e1f5d4ce56728c279787d74d2acd45de41a63e70d3f837465.js></script><link rel=stylesheet href=/fonts/google-fonts.css media=print onload='this.media="all"'><noscript><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,700&amp;family=Noto+Serif+SC:wght@400;500;700&amp;family=Source+Code+Pro:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap"></noscript><meta name=author content="YeungYeah"><meta name=description content="近期在收集处理大量的数据，通常是把 XML/文本格式的数据转为关系型，结构化的的数据，能够方便导出直接进行分析，尤其是导出能直接被 pandas 分析的格式（csv/json）。因此需要使用一个在 Python 下的 mysql 处理库，既然找了处理库，也干脆一步到位，直接选一个支持 ORM 的库。于是，就选择了 SQLAlchemy。用了一段时间后，写个记录来记下这段时间用到的常用的东西。
 SQLAlchemy 是 Python 编程语言下的一款开源软件。提供了 SQL 工具包及对象关系映射（ORM）工具，主要能满足一下的需求：
 提供对数据库的常用操作：增删改查 提供 ORM 功能，可以让操作的单元变为对象，而不用写 sql 语句进行硬编码/解码解析数据 ……"><link rel="shortcut icon" href=/favicon.ico type=image/x-icon><link rel=mask-icon href=/icons/safari-pinned-tab.svg color=#2a6df4><link rel=apple-touch-icon sizes=180x180 href=/icons/apple-touch-icon.png><meta name=apple-mobile-web-app-capable content="yes"><meta name=apple-mobile-web-app-title content="YeungYeah's Context"><meta name=apple-mobile-web-app-status-bar-style content="black"><meta name=mobile-web-app-capable content="yes"><meta name=application-name content="YeungYeah's Context"><meta name=msapplication-starturl content="../../"><meta name=msapplication-TileColor content="#fff"><meta name=msapplication-TileImage content="../../icons/mstile-150x150.png"><link rel=manifest href=/manifest.json><link rel=canonical href=https://scottyeung.top/2019/Some-Notes-About-SQLAlchemy/><script type=application/ld+json>{"@context":"https://schema.org","@type":"BlogPosting","datePublished":"2019-12-07T10:24:35+00:00","dateModified":"2022-03-03T12:41:33+08:00","url":"https://scottyeung.top/2019/Some-Notes-About-SQLAlchemy/","headline":"Some Notes About SQLAlchemy","description":"近期在收集处理大量的数据，通常是把 XML/文本格式的数据转为关系型，结构化的的数据，能够方便导出直接进行分析，尤其是导出能直接被 pandas 分析的格式（csv/json）。因此需要使用一个在 Python 下的 mysql 处理库，既然找了处理库，也干脆一步到位，直接选一个支持 ORM 的库。于是，就选择了 SQLAlchemy。用了一段时间后，写个记录来记下这段时间用到的常用的东西。\nSQLAlchemy 是 Python 编程语言下的一款开源软件。提供了 SQL 工具包及对象关系映射（ORM）工具，主要能满足一下的需求：\n提供对数据库的常用操作：增删改查 提供 ORM 功能，可以让操作的单元变为对象，而不用写 sql 语句进行硬编码/解码解析数据 ……","inLanguage":"zh-CN","articleSection":"posts","wordCount":1405,"image":"https://scottyeung.top/images/favicon-32x32.png","author":{"@type":"Person","description":"生活尽管不开心🌈我们没有不可能","email":"yeungyeah@qq.com","image":"https://scottyeung.top/images/self.jpg","url":"https://scottyeung.top/","name":"YeungYeah"},"publisher":{"@type":"Organization","name":"YeungYeah's Context","logo":{"@type":"ImageObject","url":"https://scottyeung.top/images/favicon-32x32.png"},"url":"https://scottyeung.top/"},"mainEntityOfPage":{"@type":"WebSite","@id":"https://scottyeung.top/"}}</script><meta name=twitter:card content="summary"><meta name=twitter:site content="@@ScottYeung"><meta property="og:title" content="Some Notes About SQLAlchemy"><meta property="og:description" content="近期在收集处理大量的数据，通常是把 XML/文本格式的数据转为关系型，结构化的的数据，能够方便导出直接进行分析，尤其是导出能直接被 pandas 分析的格式（csv/json）。因此需要使用一个在 Python 下的 mysql 处理库，既然找了处理库，也干脆一步到位，直接选一个支持 ORM 的库。于是，就选择了 SQLAlchemy。用了一段时间后，写个记录来记下这段时间用到的常用的东西。
 SQLAlchemy 是 Python 编程语言下的一款开源软件。提供了 SQL 工具包及对象关系映射（ORM）工具，主要能满足一下的需求：
@@ -60,13 +60,6 @@ session.commit()
     const lang = "zh-cn";
     const panel = document.getElementById('wcomments');
 
-    
-    
-    import('https://unpkg.com/@waline/client@3.16.3/dist/pageview.js')
-        .then(({ pageviewCount }) => pageviewCount({ serverURL }))
-        .catch(console.error);
-    
-
     window.loadComments = async function () {
         const css = document.createElement('link');
         css.rel = 'stylesheet';
@@ -85,7 +78,7 @@ session.commit()
             init({
                 el: '#wcomments', serverURL, lang,
                 placeholder: "欢迎来留言~",
-                pageview: false,
+                pageview:  true ,
                 comment:  true ,
                 meta: ["nick","mail","link"],
                 requiredMeta: ["nick","mail"],

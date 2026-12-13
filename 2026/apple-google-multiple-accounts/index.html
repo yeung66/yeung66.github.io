@@ -1,5 +1,5 @@
 <!doctype html><html lang=zh-CN><head prefix="og: http://ogp.me/ns# article: http://ogp.me/ns/article#"><meta charset=UTF-8><meta name=generator content="Hugo 0.122.0"><meta name=theme-color content="#fff"><meta name=viewport content="width=device-width,initial-scale=1"><meta name=format-detection content="telephone=no, date=no, address=no, email=no"><meta http-equiv=Cache-Control content="no-transform"><meta http-equiv=Cache-Control content="no-siteapp"><title>赛博"多重国籍"：账号折腾实录 | YeungYeah's Context</title>
-<link rel=stylesheet href=/css/meme.min.9d6bf67ebffdbb901cef114076837a785c0a7871adbe28786b88d1792bceb49d.css><script src=/js/meme.min.cefb8177909b770b6e915ff8554d7592186566bd53879b64562d7aac24845707.js></script><link rel=stylesheet href=/fonts/google-fonts.css media=print onload='this.media="all"'><noscript><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,700&amp;family=Noto+Serif+SC:wght@400;500;700&amp;family=Source+Code+Pro:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap"></noscript><meta name=author content="YeungYeah"><meta name=description content="最近想聊聊账号的事。
+<link rel=stylesheet href=/css/meme.min.9d6bf67ebffdbb901cef114076837a785c0a7871adbe28786b88d1792bceb49d.css><script src=/js/meme.min.e4da9a563445ef4e1f5d4ce56728c279787d74d2acd45de41a63e70d3f837465.js></script><link rel=stylesheet href=/fonts/google-fonts.css media=print onload='this.media="all"'><noscript><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,700&amp;family=Noto+Serif+SC:wght@400;500;700&amp;family=Source+Code+Pro:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap"></noscript><meta name=author content="YeungYeah"><meta name=description content="最近想聊聊账号的事。
 这东西本来只是个身份标识，但在当下的网络环境里，硬生生把我们逼成了&#34;狡兔三窟&#34;。
 作为中国大陆用户，早些年为了下一些国区没有的 App，大概率都会备一个 HK 地区的 Apple ID。那时候觉得 HK ID 挺完美的，中文界面，支付方便（绑个 Alipay HK 或者港卡），大部分该有的服务也都有。
 但这两年 AI 时代来了，局面又变了。很多 AI 服务（比如 Claude、ChatGPT 的 iOS 客户端）不仅锁国区，连 HK 区也被划到了&#34;不受支持&#34;的范畴。没办法，为了跟上时代的步伐，只能再硬着头皮去搞一个 US 地区的 Apple ID。……
@@ -23,13 +23,6 @@ illegal mirrors.
     const lang = "zh-cn";
     const panel = document.getElementById('wcomments');
 
-    
-    
-    import('https://unpkg.com/@waline/client@3.16.3/dist/pageview.js')
-        .then(({ pageviewCount }) => pageviewCount({ serverURL }))
-        .catch(console.error);
-    
-
     window.loadComments = async function () {
         const css = document.createElement('link');
         css.rel = 'stylesheet';
@@ -48,7 +41,7 @@ illegal mirrors.
             init({
                 el: '#wcomments', serverURL, lang,
                 placeholder: "欢迎来留言~",
-                pageview: false,
+                pageview:  true ,
                 comment:  true ,
                 meta: ["nick","mail","link"],
                 requiredMeta: ["nick","mail"],

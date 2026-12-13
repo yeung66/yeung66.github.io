@@ -1,5 +1,5 @@
 <!doctype html><html lang=zh-CN><head prefix="og: http://ogp.me/ns# article: http://ogp.me/ns/article#"><meta charset=UTF-8><meta name=generator content="Hugo 0.122.0"><meta name=theme-color content="#fff"><meta name=viewport content="width=device-width,initial-scale=1"><meta name=format-detection content="telephone=no, date=no, address=no, email=no"><meta http-equiv=Cache-Control content="no-transform"><meta http-equiv=Cache-Control content="no-siteapp"><title>Superpower Agent Skills in Gemini | YeungYeah's Context</title>
-<link rel=stylesheet href=/css/meme.min.9d6bf67ebffdbb901cef114076837a785c0a7871adbe28786b88d1792bceb49d.css><script src=/js/meme.min.cefb8177909b770b6e915ff8554d7592186566bd53879b64562d7aac24845707.js></script><link rel=stylesheet href=/fonts/google-fonts.css media=print onload='this.media="all"'><noscript><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,700&amp;family=Noto+Serif+SC:wght@400;500;700&amp;family=Source+Code+Pro:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap"></noscript><meta name=author content="YeungYeah"><meta name=description content="在使用 Claude Code 的过程中，superpowers 提供的 Skills 套件实在太好用了，尤其是其中的 Brainstorming、Writing-plans 和 Executing-plans。用上这些技能后，明显能感觉到 AI 干起活来更有章法，逻辑性提升显著。
+<link rel=stylesheet href=/css/meme.min.9d6bf67ebffdbb901cef114076837a785c0a7871adbe28786b88d1792bceb49d.css><script src=/js/meme.min.e4da9a563445ef4e1f5d4ce56728c279787d74d2acd45de41a63e70d3f837465.js></script><link rel=stylesheet href=/fonts/google-fonts.css media=print onload='this.media="all"'><noscript><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,700&amp;family=Noto+Serif+SC:wght@400;500;700&amp;family=Source+Code+Pro:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap"></noscript><meta name=author content="YeungYeah"><meta name=description content="在使用 Claude Code 的过程中，superpowers 提供的 Skills 套件实在太好用了，尤其是其中的 Brainstorming、Writing-plans 和 Executing-plans。用上这些技能后，明显能感觉到 AI 干起活来更有章法，逻辑性提升显著。
 最近我也在研究 Claude Code 以外的代码 Agent CLI 工具。既然开了 Gemini 的会员，就顺手试了试 Google 官方提供的 CLI 工具。虽然 Gemini CLI 也支持 Agent Skills，但在命令格式和规则细节上与 Claude 存在一些差异。目前官方的 superpowers 尚未正式支持 Gemini（尽管我在 Issue 列表中看到似乎有相关分支正在开发中）。
 与其被动等待，不如自己动手。于是我决定以 Claude Code 为蓝本，动手迁移并复刻一个 Gemini 版的 superpowers。
 项目仓库现已开源：gemini-superpowers
@@ -24,13 +24,6 @@ illegal mirrors.
     const lang = "zh-cn";
     const panel = document.getElementById('wcomments');
 
-    
-    
-    import('https://unpkg.com/@waline/client@3.16.3/dist/pageview.js')
-        .then(({ pageviewCount }) => pageviewCount({ serverURL }))
-        .catch(console.error);
-    
-
     window.loadComments = async function () {
         const css = document.createElement('link');
         css.rel = 'stylesheet';
@@ -49,7 +42,7 @@ illegal mirrors.
             init({
                 el: '#wcomments', serverURL, lang,
                 placeholder: "欢迎来留言~",
-                pageview: false,
+                pageview:  true ,
                 comment:  true ,
                 meta: ["nick","mail","link"],
                 requiredMeta: ["nick","mail"],
