@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>YeungYeah's Context</title><link>https://scottyeung.top/</link><description>热爱折腾代码与工具，偶尔在焦虑中寻找平衡。
-这里没有标准答案，只有关于技术、阅读与生活感悟的真实上下文。</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>zh-CN</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Sun, 13 Dec 2026 03:52:06 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/atom.xml"/><item><title>修复 Hugo 博客文章修改日期全被 CI 刷新的问题</title><link>https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/</link><guid isPermaLink="true">https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/</guid><pubDate>Fri, 04 Dec 2026 19:50:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>今天看自己博客的时候，突然发现一个奇怪的现象：文章的最后修改日期好像全变成了 &lt;code>2026.10.27&lt;/code>。印象里那天并没有做过什么批量修改，懒得自己翻配置，就直接丢给 AI 去查原因、顺便帮忙修一下。&lt;/p>
+这里没有标准答案，只有关于技术、阅读与生活感悟的真实上下文。</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>zh-CN</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Sat, 19 Dec 2026 02:38:27 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/atom.xml"/><item><title>AI 禁用与大公司</title><link>https://scottyeung.top/2026/ai-ban-and-big-companies/</link><guid isPermaLink="true">https://scottyeung.top/2026/ai-ban-and-big-companies/</guid><pubDate>Sat, 19 Dec 2026 10:32:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>大概几周前，公司发了公告，说以后禁止在工作里用个人订阅的 AI，到点直接「拉闸」一刀切，后面只能用内部产品，或者统一采购的第三方模型。消息一出争议很大，内部几乎清一色都在反对。但没什么用，大老板亲自下场安抚，大意很明确：大家的反馈都收到了，问题也在想办法解决，但线还是要下，个人订阅还是不能用。&lt;/p>
+&lt;p>我算是全面拥抱 AI 的那类人，对好用模型的依赖度非常高。日常开发、调试、测试，包括线上排查、运维和发布，现在基本都交给 AI 在干。来这家公司之前，有朋友跟我说这里的 AI「量大管够」。真进来之后，一开始我也老老实实用过内部工具，比如自家出的 AI 编程 IDE，但用久了发现也就那么回事。公司里各平台团队都在做 AI 工具，其实核心无非两块，一是内部各个环节的打通，二是底层模型能力。环节打通之后大家都能复用，最后拼的还是模型够不够强，供给够不够大、稳不稳。&lt;/p>
+&lt;p>偏偏内部工具在供给上问题很大。越是好用的模型排队越离谱，按周限额给的量也不多，最折磨人的是极不稳定，有些平台提供的模型动不动就挂掉，整个会话直接中断，非常打断思路。琢磨了一圈，我大概在 9 月把自己的 GPT 订阅升到了 200 美元档，直接拿到工作里用。当时周围不少同事也是这么干的，我才跟着切了过来。&lt;/p>
+&lt;p>刚切过来的时候，模型好像还在 GPT 5.6，当时甚至都不知道有没有 SOL。但用上个人订阅之后，爽的地方真不只是量大，而是彻底告别了排队和掉线，还能开 Fast 模式。那种又快又稳的体验，内部工具根本没法比。&lt;/p>
+&lt;p>另一个好处是能第一时间用上最新模型，今天刚发，明天就能拿到手里干活，像现在就在爽用 6.3 Astra，量足能力也强。其实发展到现在，各家最顶尖的模型能力差距已经不大了，都能用、也都好用，拉开体验差距的反而是快不快、稳不稳。至少对我来说，能力差不多的情况下，我完全愿意牺牲一点点上限，去换更快的响应速度。&lt;/p>
+&lt;p>再看这次一刀切的操作。之前说会给每个人发一个带额度的 Agent Plan，结果下周就要停掉外部接入了，到这周方案都还没放出来让大家接入。我挺纳闷的，难道打算拉闸当天直接硬切吗？定政策的人到底是不是真在一线用 AI 办公？这么大的工具切换，连个过渡和适应期都不给？当然，把这些问题提上去，对方的态度给人的感觉就是「以前让你们用是开恩，本来就不合规」。制定政策的人和一线干活的人，利益点从根子上就不在一边。&lt;/p>
+&lt;p>说实话，这事让我觉得很痛，有点难以接受，也很焦虑。从下周开始，我的实际产出能力大概率会往下掉，可业务需求和工作节奏早就按之前被 AI 拉高后的标准定死了。工具和模型突然受限，能力被硬生生拽下来，我真不知道还能不能稳住原来的效率；就算咬牙维持住，个人肯定也得搭进去多得多的精力。内部讨论这件事的时候，有人抛了个词叫「平庸的重力」，我挺有共鸣的。从数据安全和合规的角度，公司不让用个人订阅我完全理解，但要么一开始就严格禁掉，大家也没什么好说的；既然放任到现在才切，就该给足过渡措施和替代方案，而不是先把效率预期垫得老高，再突然抽梯子让人摔下来。&lt;/p>
+&lt;p>现在还在灰度阶段，切回所谓合规的官方 API 后，苗头就已经很明显了。为了合规，能用的海外模型基本只剩 GPT，剩下的就是 DeepSeek、GLM、Kimi 这些。真正能打的顶尖模型就那一两个，全员一窝蜂涌过去，公司那点采购负载肯定扛不住。到时候大概率要么随时崩，要么重新排长队，接着流量被挤兑到 DeepSeek 这类次一级模型上，最后大家一起爆满，怎么用都难受。&lt;/p>
+&lt;p>更让人无语的是，公司还鼓励大家通过「切换不同模型」来省钱、提高 Token 效率。听着就荒唐，还不是自己没能力提供充足供给才这么讲？以前大家是自掏腰包买订阅，现在你收回来又不给够量，凭什么反过来要求一线去降本？而且走官方采购，新模型永远慢半拍。6.3 上周就发了，我个人订阅这周已经在用，官方这边连影子都还没见到。&lt;/p>
+&lt;p>用量计费也是个黑盒，公司说你用了多少就是多少。已经有灰度的同事反馈，GPT 6.2 一个会话就直接烧掉了一半额度，官方的解释是「缓存命中率不高」。照这么算，额度烧完了是不是就可以直接下班了？想想都觉得讽刺。作为一家头部大公司，一线员工用的却不是最顶尖的工具。为了所谓的合规，在最前沿的效率竞争里主动落了下风：别人都在用 Claude Opus 5.6、Gemini Carbon、GPT 6.3 Ultra High，开着 Fast 模式一起干，我们还在守着 6.2 Ultra，不敢开 High 也没有 Fast，只能硬着头皮排队，还得提防随时崩掉重跑。&lt;/p>
+&lt;p>其实我也在琢磨另一件事。9 月份之前，大家用的不过是 5.6 这类当时的顶尖模型，跟现在比能力肯定差一截，但放在当时其实也完全够用。按理说，现在一刀切之后，就算最新模型抢不到、额度不够，退一步去用两三个月前的老 SOTA，人少负载好，能力上也该够用才对。可现实里好像根本退不回去。一方面不知道这些老模型是不是已经下线，或者根本没留多少供给；另一方面，就算真给用，心里还是会觉得不够、还是焦虑。仔细想想，其实也没那么娇气，只是真把工作方式切到新上限之后，再退回去就怎么用都别扭了。&lt;/p>
+&lt;p>今年我司的大模型也做过几次公开采访，但表现一直不如预期，没拿出什么特别出彩的东西。我有时候也在想，会不会正是这个原因：连自家一线研发的工具都比不过别人，拿什么去跟外面卷？至于嘴上说的「不争」，听着更像借口。毕竟还有别的业务可以躺着赚钱，自然也没动力去高投入、高风险地死磕这些事。&lt;/p>
+&lt;p>越想越觉得无力，最后大概还是那句老话，「再苦一苦百姓」吧。毕竟在这里，发展和效率从来不是排第一的，合规才是，少数人的 KPI 也永远排在大多数干活的人前面。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E4%BD%9C/">工作</category><category domain="https://scottyeung.top/tags/%E5%90%90%E6%A7%BD/">吐槽</category><category domain="https://scottyeung.top/tags/%E9%9A%8F%E7%AC%94/">随笔</category></item><item><title>修复 Hugo 博客文章修改日期全被 CI 刷新的问题</title><link>https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/</link><guid isPermaLink="true">https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/</guid><pubDate>Fri, 04 Dec 2026 19:50:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>今天看自己博客的时候，突然发现一个奇怪的现象：文章的最后修改日期好像全变成了 &lt;code>2026.10.27&lt;/code>。印象里那天并没有做过什么批量修改，懒得自己翻配置，就直接丢给 AI 去查原因、顺便帮忙修一下。&lt;/p>
 &lt;h2 id="原因和修复">原因和修复&lt;/h2>
 &lt;p>AI 查完配置和部署历史，很快给出了结论。&lt;/p>
 &lt;p>问题出在 &lt;code>config.toml&lt;/code> 里一直沿用的默认配置：&lt;code>lastmod&lt;/code> 的取值顺序是 &lt;code>[&amp;quot;lastmod&amp;quot;, &amp;quot;:git&amp;quot;, &amp;quot;:fileModTime&amp;quot;, &amp;quot;:default&amp;quot;]&lt;/code>，但 &lt;code>enableGitInfo&lt;/code> 一直关着（&lt;code>false&lt;/code>）。我的文章又都没手写 &lt;code>lastmod&lt;/code>，Hugo 跳过 &lt;code>:git&lt;/code> 之后，就直接去读文件的系统修改时间 &lt;code>:fileModTime&lt;/code> 了。&lt;/p>
@@ -193,61 +205,4 @@
 &lt;h2 id="ai-加工与人味的悖论">AI 加工与“人味”的悖论&lt;/h2>
 &lt;p>话虽如此，实际操作中往往还是会忍不住让 AI 来加工一遍，这样一来，“人味”可能就在加工中被稀释甚至丢掉了。&lt;/p>
 &lt;p>比如这篇文章，原本是我用语音输入转写的文字。想法是我自己的，内容也全是我说出来的，但它经历了至少两层加工：语音转写时，软件的 AI 模型已经做了一次调整修饰；之后觉得文本还是太口语化、结构也散，又拿去让 AI 再润色一版。&lt;/p>
-&lt;p>所以，即使内容原本是有“人味”的，经过 AI 的多次加工之后，还能剩下多少呢？说实话我也不确定。但我觉得，只要核心的想法和判断仍然是自己的，这个过程或许也没什么问题——毕竟，工具从来都是为表达服务的。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E8%AE%B0%E5%BD%95/">记录</category><category domain="https://scottyeung.top/tags/notes/">notes</category><category domain="https://scottyeung.top/tags/%E5%90%90%E6%A7%BD/">吐槽</category><category domain="https://scottyeung.top/tags/%E5%8D%9A%E5%AE%A2/">博客</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category></item><item><title>vibe coding: ccpclean 残留进程清理</title><link>https://scottyeung.top/2026/ccpclean/</link><guid isPermaLink="true">https://scottyeung.top/2026/ccpclean/</guid><pubDate>Thu, 26 Feb 2026 11:50:16 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>最近我大量使用 Claude Code 进行 Vibe Coding，也做了不少自己的小项目和小工具。这些工具在运行时，往往会启动本地服务器来提供 Web 或 API 服务。本地调试确实很方便，但问题在于，用完之后它们并不总能被彻底关闭。&lt;/p>
-&lt;p>有时即使显式让它退出，进程也未必真的结束；有时直接关闭会话窗口，服务却依然在后台运行。久而久之，系统里就残留了不少 Web 服务进程，占用内存和端口。&lt;/p>
-&lt;p>这类残留进程会带来几个比较麻烦的问题：&lt;/p>
-&lt;h3 id="1-ai-误判服务状态">1. AI 误判服务状态&lt;/h3>
-&lt;p>在 AI Coding 场景下，AI 判断服务是否启动，通常只是简单扫描端口是否被占用。&lt;br>
-如果某个端口早已被旧项目占用，AI 很可能误以为当前服务已经启动成功，但实际上目标进程根本没有运行。&lt;/p>
-&lt;p>结果就是：&lt;strong>看起来一切正常，实际上什么都没跑起来。&lt;/strong>&lt;/p>
-&lt;h3 id="2-端口冲突导致反复修改配置">2. 端口冲突导致反复修改配置&lt;/h3>
-&lt;p>当端口被占用时，AI 需要重新启动服务。但很多项目的端口是写死在配置文件中的，于是它不得不读取文件、修改端口、再运行服务。&lt;/p>
-&lt;p>由于每次冲突的端口都不一样，几乎每次都要改一遍配置。&lt;br>
-这种“改端口—重启—再改端口”的循环，非常影响节奏。&lt;/p>
-&lt;h3 id="3-自动关闭进程容易误杀">3. 自动关闭进程容易误杀&lt;/h3>
-&lt;p>如果让 AI 去“清理端口占用”，问题就更复杂了。&lt;br>
-它通常只是扫描占用端口的进程，然后直接终止。&lt;/p>
-&lt;p>但 AI 并不知道哪些进程是当前项目的，哪些是你正在运行的重要服务。&lt;br>
-一刀切式地 kill 掉，很容易误伤无辜。&lt;/p>
-&lt;hr>
-&lt;p>基于这些困扰，我干脆写了一个小工具，用来手动、快速清理这些遗留的端口进程。&lt;/p>
-&lt;p>它可以一键列出所有占用端口的进程，让我自行判断并清理。&lt;/p>
-&lt;p>既然是日常会频繁使用的小工具，那就干脆做成命令行工具，一键调用。&lt;br>
-于是我用 Rust 写了一个 TUI（Terminal UI）程序。从开始到完成不到一天时间，就已经开发完成，并发布到了 GitHub 和 Cargo 上。&lt;/p>
-&lt;p>感兴趣的话可以试试：&lt;/p>
-&lt;p>👉 &lt;a href="https://github.com/yeung66/ccpclean">https://github.com/yeung66/ccpclean&lt;/a>&lt;br>
-可以通过 &lt;code>cargo install&lt;/code> 安装，或者直接下载二进制文件运行。&lt;/p>
-&lt;hr>
-&lt;h2 id="核心逻辑">核心逻辑&lt;/h2>
-&lt;p>程序本身的逻辑非常简单：&lt;/p>
-&lt;ul>
-&lt;li>扫描当前系统进程&lt;/li>
-&lt;li>找出所有占用端口的进程&lt;/li>
-&lt;li>展示相关信息，包括：
-&lt;ul>
-&lt;li>执行命令&lt;/li>
-&lt;li>父进程信息&lt;/li>
-&lt;/ul>
-&lt;/li>
-&lt;li>支持手动选择并终止进程&lt;/li>
-&lt;/ul>
-&lt;p>通过父进程和命令信息，基本可以判断该服务属于哪个项目。&lt;/p>
-&lt;p>此外，我加入了一些简单规则，用来判断该进程是否可能由 Claude Code 或其他 AI Agent 启动，并给出一个参考评分，用来辅助判断是否值得清理。&lt;/p>
-&lt;hr>
-&lt;h2 id="宽松模式">宽松模式&lt;/h2>
-&lt;p>除了默认模式，还提供了一个“宽松模式”。&lt;/p>
-&lt;p>因为遗留服务不仅发生在 AI 场景中。&lt;br>
-很多时候我们在命令行启动一个服务，关闭终端后它依然在后台运行。&lt;/p>
-&lt;p>宽松模式会列出所有占用端口的服务，方便逐个浏览、筛选和清理。&lt;/p>
-&lt;hr>
-&lt;p>当然，这些事情完全可以通过原生命令行工具实现，比如：&lt;/p>
-&lt;ul>
-&lt;li>&lt;code>lsof&lt;/code>&lt;/li>
-&lt;li>&lt;code>netstat&lt;/code>&lt;/li>
-&lt;li>&lt;code>ss&lt;/code>&lt;/li>
-&lt;li>&lt;code>kill&lt;/code>&lt;/li>
-&lt;/ul>
-&lt;p>但当你需要频繁做这件事时，一个专门的小工具会更高效。&lt;/p>
-&lt;p>而且，用 Rust 写个 TUI 的体验本身也很不错。&lt;br>
-在 AI 的加持下，从想法到可用版本几乎没有门槛。&lt;/p>
-&lt;p>既然能提效，又几乎不费劲，那为什么不用一个小工具呢？&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category><category domain="https://scottyeung.top/tags/Rust/">Rust</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category></item></channel></rss>
+&lt;p>所以，即使内容原本是有“人味”的，经过 AI 的多次加工之后，还能剩下多少呢？说实话我也不确定。但我觉得，只要核心的想法和判断仍然是自己的，这个过程或许也没什么问题——毕竟，工具从来都是为表达服务的。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E8%AE%B0%E5%BD%95/">记录</category><category domain="https://scottyeung.top/tags/notes/">notes</category><category domain="https://scottyeung.top/tags/%E5%90%90%E6%A7%BD/">吐槽</category><category domain="https://scottyeung.top/tags/%E5%8D%9A%E5%AE%A2/">博客</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category></item></channel></rss>
