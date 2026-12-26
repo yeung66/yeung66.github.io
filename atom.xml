@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>YeungYeah's Context</title><link>https://scottyeung.top/</link><description>热爱折腾代码与工具，偶尔在焦虑中寻找平衡。
-这里没有标准答案，只有关于技术、阅读与生活感悟的真实上下文。</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>zh-CN</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Sat, 19 Dec 2026 02:38:27 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/atom.xml"/><item><title>AI 禁用与大公司</title><link>https://scottyeung.top/2026/ai-ban-and-big-companies/</link><guid isPermaLink="true">https://scottyeung.top/2026/ai-ban-and-big-companies/</guid><pubDate>Sat, 19 Dec 2026 10:32:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>大概几周前，公司发了公告，说以后禁止在工作里用个人订阅的 AI，到点直接「拉闸」一刀切，后面只能用内部产品，或者统一采购的第三方模型。消息一出争议很大，内部几乎清一色都在反对。但没什么用，大老板亲自下场安抚，大意很明确：大家的反馈都收到了，问题也在想办法解决，但线还是要下，个人订阅还是不能用。&lt;/p>
+这里没有标准答案，只有关于技术、阅读与生活感悟的真实上下文。</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>zh-CN</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Sat, 26 Dec 2026 03:50:27 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/atom.xml"/><item><title>写作工作流</title><link>https://scottyeung.top/2026/writing-workflow/</link><guid isPermaLink="true">https://scottyeung.top/2026/writing-workflow/</guid><pubDate>Sat, 26 Dec 2026 11:49:54 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>以前写博客总觉得是件挺正式的事，得专门拿出电脑，老老实实坐在办公桌前写。再加上博客源码一般只放在固定那台电脑上，没法换个设备接着写，弄起来其实挺麻烦的。&lt;/p>
+&lt;p>平时偶尔冒出点灵感，或者有想写的话题，转头就忘了。为了记下来，有时候会用手机建个空文档，写个开头或者拉个大纲，结果放着放着也就再也没打开过。之前我也试过先在手机上用笔记 App 随时把内容写出来，不用非得守着电脑。可真到要发布的时候，还是得回到电脑前操作。&lt;/p>
+&lt;p>现在有了 AI 和各种 Agent 就不一样了，博客发布这件事基本可以直接托管给我的 Grok Bot。以前可能只是找个地方把稿子写好，再让 Bot 帮忙润色，现在可以再往前走一步，直接做成全自动的。&lt;/p>
+&lt;p>做法其实挺简单的，我在 Apple Notes 里专门建了个目录。想写的时候就新建一条笔记，直接用语音输入把想法一口气口喷出来，现在用的是 Typeless。说得差不多了，我就去找 Bot，让它自己去拉我 Apple Notes 里的内容，帮我整理润色成一篇文章。&lt;/p>
+&lt;p>Typeless 自己在转文字的时候就会先轻度润色一遍，之后 Bot 会再拿其他 Agent review 一下，看看语音输入有没有转错词，或者有哪些地方需要跟我再确认。不过只靠单个 Agent 润色，文章的 AI 味经常还是有点重，所以我最近觉得需要的话，还会再让它调 Codex 或者 Gemini 过一遍，把 AI 味压下去。&lt;/p>
+&lt;p>稿子定下来之后，就交给 Bot 去操作本地仓库，把博客源文件生成好发出去，发完再顺手帮我检查一遍线上页面，确认真的发布成功了。&lt;/p>
+&lt;p>这么一套跑下来，现在完全只靠手机，就能把一篇公开博客从头写完发出去。你现在看到的这篇文章，就是靠这套流程在手机上写出来发上去的。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category><category domain="https://scottyeung.top/tags/%E5%86%99%E4%BD%9C/">写作</category><category domain="https://scottyeung.top/tags/%E5%8D%9A%E5%AE%A2/">博客</category></item><item><title>AI 禁用与大公司</title><link>https://scottyeung.top/2026/ai-ban-and-big-companies/</link><guid isPermaLink="true">https://scottyeung.top/2026/ai-ban-and-big-companies/</guid><pubDate>Sat, 19 Dec 2026 10:32:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>大概几周前，公司发了公告，说以后禁止在工作里用个人订阅的 AI，到点直接「拉闸」一刀切，后面只能用内部产品，或者统一采购的第三方模型。消息一出争议很大，内部几乎清一色都在反对。但没什么用，大老板亲自下场安抚，大意很明确：大家的反馈都收到了，问题也在想办法解决，但线还是要下，个人订阅还是不能用。&lt;/p>
 &lt;p>我算是全面拥抱 AI 的那类人，对好用模型的依赖度非常高。日常开发、调试、测试，包括线上排查、运维和发布，现在基本都交给 AI 在干。来这家公司之前，有朋友跟我说这里的 AI「量大管够」。真进来之后，一开始我也老老实实用过内部工具，比如自家出的 AI 编程 IDE，但用久了发现也就那么回事。公司里各平台团队都在做 AI 工具，其实核心无非两块，一是内部各个环节的打通，二是底层模型能力。环节打通之后大家都能复用，最后拼的还是模型够不够强，供给够不够大、稳不稳。&lt;/p>
 &lt;p>偏偏内部工具在供给上问题很大。越是好用的模型排队越离谱，按周限额给的量也不多，最折磨人的是极不稳定，有些平台提供的模型动不动就挂掉，整个会话直接中断，非常打断思路。琢磨了一圈，我大概在 9 月把自己的 GPT 订阅升到了 200 美元档，直接拿到工作里用。当时周围不少同事也是这么干的，我才跟着切了过来。&lt;/p>
 &lt;p>刚切过来的时候，模型好像还在 GPT 5.6，当时甚至都不知道有没有 SOL。但用上个人订阅之后，爽的地方真不只是量大，而是彻底告别了排队和掉线，还能开 Fast 模式。那种又快又稳的体验，内部工具根本没法比。&lt;/p>
@@ -172,37 +178,4 @@
 &lt;p>但问题在于，文笔和结构本身其实也是表达的一部分。你没有认真输出，最后被 AI 补上的那部分，本质上也已经成了 AI 的理解。&lt;/p>
 &lt;p>我之前看到过一个观点，大意是：在 AI 能力越来越强的未来，个人最重要的能力之一，反而会变成表达能力。表达能力越强，就越能准确、清晰地和 AI 交互，也越能更好地指挥 AI。只有当你自己足够清楚地知道自己想要什么，并且能够准确说出来时，才更有机会真正做到“言出法随”。&lt;/p>
 &lt;p>这样看下来，真正形成差异化的，可能恰恰就是表达本身。&lt;/p>
-&lt;p>所以还是得继续练。练文字水平，练输出能力，而且是各方面的输出能力。博客要写，其他平台上的表达也一样要练。还是得继续努力。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category><category domain="https://scottyeung.top/tags/%E5%90%90%E6%A7%BD/">吐槽</category><category domain="https://scottyeung.top/tags/%E8%BE%93%E5%85%A5%E6%B3%95/">输入法</category><category domain="https://scottyeung.top/tags/%E4%BA%A7%E5%93%81/">产品</category><category domain="https://scottyeung.top/tags/%E5%86%99%E4%BD%9C/">写作</category></item><item><title>AI 时代，还有什么值得自己写？</title><link>https://scottyeung.top/2026/note-taking-in-ai-era/</link><guid isPermaLink="true">https://scottyeung.top/2026/note-taking-in-ai-era/</guid><pubDate>Sat, 04 Apr 2026 16:00:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>我曾经是一个非常习惯做笔记、写文章的人。学习的时候，总觉得如果只是看了一遍而没有动手做点什么，就好像没有真正学到东西。&lt;/p>
-&lt;p>对于技术性的内容，可以通过动手实操来掌握；但对于知识型的内容，似乎只能靠输出——做笔记、写总结——来验证自己是否真的有所收获。&lt;/p>
-&lt;p>不过，“记笔记”这件事其实比较笼统。笔记至少可以分为两种：一种是&lt;strong>主观输出型&lt;/strong>，由自己思考、总结得出，能写出这样的笔记自然没什么问题；另一种是&lt;strong>摘录整理型&lt;/strong>，也是大多数人更常做的——把学到的内容摘录下来，最多做一些结构化整理。&lt;/p>
-&lt;p>这种摘录式的笔记，记下来似乎没什么意义：记完不过是堆在知识库里，不一定会再翻出来看，顶多是偶尔需要的时候去笔记软件里搜一下。但如果不记，又会有种不安感，好像没有学过一样。尤其是刷网课、看视频的时候，看完不留下点什么，总觉得白看了。这种矛盾感大概很多人都有。&lt;/p>
-&lt;h2 id="ai-时代的冲击">AI 时代的冲击&lt;/h2>
-&lt;p>到了 LLM 的时代，再回过头来看这个问题，笔记和博客还有写的意义吗？&lt;/p>
-&lt;p>先说博客。以前我的博客更多是记录解决问题的过程——遇到一个技术问题，从网上搜集资料，自己整理出一套解法，写下来。比如一些早期的文章里就有这样的内容，那时候可能更喜欢把遇到的问题、学到的东西直接贴出来分享：&lt;/p>
-&lt;ul>
-&lt;li>&lt;a href="https://scottyeung.top/2018/Mysql%E5%BF%98%E4%BA%86root%E5%AF%86%E7%A0%81%E6%80%8E%E4%B9%88%E5%8A%9E/">Mysql 忘了 root 密码怎么办&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://scottyeung.top/2018/Linux%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E4%B8%AD%E6%93%8D%E4%BD%9C%E6%96%87%E4%BB%B6%E5%AF%BC%E8%87%B4NTFS%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E4%B8%AD%E6%96%87%E4%BB%B6%E4%B8%A2%E5%A4%B1/">Linux 文件系统中操作文件导致 NTFS 文件系统中文件丢失&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://scottyeung.top/2019/Some-Notes-About-SQLAlchemy/">Some Notes About SQLAlchemy&lt;/a>&lt;/li>
-&lt;/ul>
-&lt;p>但现在，这些内容直接丢给 AI 问一句，基本就能得到答案了。那还有记录下来的必要吗？&lt;/p>
-&lt;p>这也是为什么我的博客里技术类文章越来越少。写得浅的没什么价值，写得深的又很吃力，而且深度内容往往还在不断迭代，也不太适合直接发出来。&lt;/p>
-&lt;p>再说笔记。现在让 AI 随手一 gen，它就能结构化、系统化地列出完整的知识内容。以前看到有用的东西会顺手记一下，现在本身就已经在与 AI 的交互中完成了学习，记笔记的动作也变成了让 AI 去读文档、自动总结。再加上 AI 工具已经可以直接对接 Obsidian 这类本地笔记软件，一句话就能把内容写进文档目录，做笔记的过程大大加速了。&lt;/p>
-&lt;p>但加速之后，这些笔记就一定会去看吗？这些在以前看来更珍贵的知识内容，现在真的更有用吗？也未必。&lt;/p>
-&lt;h2 id="哪些内容仍然值得写">哪些内容仍然值得写&lt;/h2>
-&lt;p>认真想了一下，还是有些东西值得记录：&lt;/p>
-&lt;ol>
-&lt;li>
-&lt;p>&lt;strong>知识的大纲与索引&lt;/strong>：具体的知识细节确实可以交给 AI 来生成，但一套属于自己的大纲、关键词索引或结构化框架，仍然有助于记忆和检索。AI 能给你答案，但你需要知道该问什么问题。&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>&lt;strong>个人经历的过程记录&lt;/strong>：过程记录本质上是一种叙事（storytelling），它的价值不在于提供技术参考，而在于记录本身。作为一份属于自己的记录，它不需要”有用”，存在即可。&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>&lt;strong>个人的想法与观点&lt;/strong>：尤其是带有真情实感的表达。这类内容完全属于个人，AI 无法替代生成——或者说，AI 生成的内容代表不了你自己。&lt;/p>
-&lt;/li>
-&lt;/ol>
-&lt;p>归根到底，核心还是要回到“人”上面：写关于人的内容，带有人味，记录人身上真实发生的事情和真实的感受。&lt;/p>
-&lt;h2 id="ai-加工与人味的悖论">AI 加工与“人味”的悖论&lt;/h2>
-&lt;p>话虽如此，实际操作中往往还是会忍不住让 AI 来加工一遍，这样一来，“人味”可能就在加工中被稀释甚至丢掉了。&lt;/p>
-&lt;p>比如这篇文章，原本是我用语音输入转写的文字。想法是我自己的，内容也全是我说出来的，但它经历了至少两层加工：语音转写时，软件的 AI 模型已经做了一次调整修饰；之后觉得文本还是太口语化、结构也散，又拿去让 AI 再润色一版。&lt;/p>
-&lt;p>所以，即使内容原本是有“人味”的，经过 AI 的多次加工之后，还能剩下多少呢？说实话我也不确定。但我觉得，只要核心的想法和判断仍然是自己的，这个过程或许也没什么问题——毕竟，工具从来都是为表达服务的。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E8%AE%B0%E5%BD%95/">记录</category><category domain="https://scottyeung.top/tags/notes/">notes</category><category domain="https://scottyeung.top/tags/%E5%90%90%E6%A7%BD/">吐槽</category><category domain="https://scottyeung.top/tags/%E5%8D%9A%E5%AE%A2/">博客</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category></item></channel></rss>
+&lt;p>所以还是得继续练。练文字水平，练输出能力，而且是各方面的输出能力。博客要写，其他平台上的表达也一样要练。还是得继续努力。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category><category domain="https://scottyeung.top/tags/%E5%90%90%E6%A7%BD/">吐槽</category><category domain="https://scottyeung.top/tags/%E8%BE%93%E5%85%A5%E6%B3%95/">输入法</category><category domain="https://scottyeung.top/tags/%E4%BA%A7%E5%93%81/">产品</category><category domain="https://scottyeung.top/tags/%E5%86%99%E4%BD%9C/">写作</category></item></channel></rss>

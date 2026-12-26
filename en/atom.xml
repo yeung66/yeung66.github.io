@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>YeungYeah's Context</title><link>https://scottyeung.top/en/</link><description>Tinkering with code and tools, finding balance in anxiety.
-No standard answers here, just the honest context of tech, reading, and life.</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>en-US</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Sat, 19 Dec 2026 02:38:28 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/en/atom.xml"/><item><title>The AI Ban and Big Companies</title><link>https://scottyeung.top/en/2026/ai-ban-and-big-companies/</link><guid isPermaLink="true">https://scottyeung.top/en/2026/ai-ban-and-big-companies/</guid><pubDate>Sat, 19 Dec 2026 10:32:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>A few weeks ago, the company put out an announcement: from now on, using personally subscribed AI at work is banned. At some point they'd just pull the plug in one sweep, and after that we'd only be allowed to use internal products or third-party models the company buys centrally. The news caused a big stir, and inside the company the reaction was almost uniformly against it. It didn't help, though. A top executive stepped in personally to calm everyone down, and the message was clear: the feedback has been received and they're looking into ways to fix the problems, but the plug is still getting pulled, and personal subscriptions are still off limits.&lt;/p>
+No standard answers here, just the honest context of tech, reading, and life.</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>en-US</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Sat, 26 Dec 2026 03:50:27 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/en/atom.xml"/><item><title>My Writing Workflow</title><link>https://scottyeung.top/en/2026/writing-workflow/</link><guid isPermaLink="true">https://scottyeung.top/en/2026/writing-workflow/</guid><pubDate>Sat, 26 Dec 2026 11:49:54 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>Writing a blog used to feel like a pretty formal thing to me. I had to get my computer out and sit down properly at my desk to write. On top of that, the blog source usually lived on one fixed computer, so I couldn't switch to another device and keep going. It was honestly a bit of a hassle.&lt;/p>
+&lt;p>Every now and then I'd get a bit of inspiration, or think of a topic I wanted to write about, and then forget it the moment I turned around. To hold onto it, I'd sometimes create an empty document on my phone and write an opening or sketch an outline, and then it would just sit there and I'd never open it again. Before this, I also tried writing things down in a notes app on my phone whenever I wanted, so I didn't have to be stuck at the computer. But when it came time to publish, I still had to go back to the computer.&lt;/p>
+&lt;p>Now that there are AI and all kinds of agents, things are different. Publishing to the blog can basically be handed straight over to my Grok Bot. Before, I might just write the draft somewhere and have the Bot polish it. Now I can go a step further and make the whole thing fully automatic.&lt;/p>
+&lt;p>The setup is actually pretty simple. I made a dedicated folder in Apple Notes. When I want to write, I create a new note and just dictate my thoughts in one go with voice input. Right now I use Typeless. Once I've said about enough, I go find the Bot and have it pull the content from my Apple Notes and turn it into a polished article.&lt;/p>
+&lt;p>Typeless already does a light polish when it turns speech into text. After that, the Bot gets another agent to review it and see whether voice input got any words wrong, or whether there are spots that need me to confirm. But when only a single agent does the polishing, the writing often still sounds pretty AI-ish. So lately, when I feel it needs it, I'll have it run the draft through Codex or Gemini once more to tone that down.&lt;/p>
+&lt;p>Once the draft is settled, I hand it to the Bot to work with the local repo, generate the blog source files, and publish them. After publishing, it also checks the live page for me to make sure it really went up.&lt;/p>
+&lt;p>With all of this in place, I can now write and publish a public blog post from start to finish using only my phone. The post you're reading right now was written and published on my phone through this same workflow.&lt;/p></description><category domain="https://scottyeung.top/en/posts/">posts</category><category domain="https://scottyeung.top/en/tags/AI/">AI</category><category domain="https://scottyeung.top/en/tags/tools/">tools</category><category domain="https://scottyeung.top/en/tags/writing/">writing</category><category domain="https://scottyeung.top/en/tags/blog/">blog</category></item><item><title>The AI Ban and Big Companies</title><link>https://scottyeung.top/en/2026/ai-ban-and-big-companies/</link><guid isPermaLink="true">https://scottyeung.top/en/2026/ai-ban-and-big-companies/</guid><pubDate>Sat, 19 Dec 2026 10:32:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>A few weeks ago, the company put out an announcement: from now on, using personally subscribed AI at work is banned. At some point they'd just pull the plug in one sweep, and after that we'd only be allowed to use internal products or third-party models the company buys centrally. The news caused a big stir, and inside the company the reaction was almost uniformly against it. It didn't help, though. A top executive stepped in personally to calm everyone down, and the message was clear: the feedback has been received and they're looking into ways to fix the problems, but the plug is still getting pulled, and personal subscriptions are still off limits.&lt;/p>
 &lt;p>I'm the kind of person who has fully embraced AI, and I rely heavily on good models. Day-to-day development, debugging, testing, plus troubleshooting, operations, and releases in production are now basically all handled by AI. Before I joined, a friend told me the AI here was &amp;quot;plentiful and unlimited.&amp;quot; Once I actually got here, I did dutifully use the internal tools at first, like the company's own AI coding IDE, but after a while I found it was just so-so. Lots of platform teams here are building AI tools, and it really comes down to two things: how well the internal steps are connected, and how good the underlying model is. Once the connections are in place, every tool can reuse them, so in the end it still comes down to whether the model is strong enough, and whether there's enough supply and it's stable.&lt;/p>
 &lt;p>Supply is exactly where the internal tools fall short. The better the model, the worse the queues. The weekly quotas don't give you much either. The most painful part is how unstable they are. Models on some platforms just go down out of nowhere, and the whole session dies, which really breaks your train of thought. After thinking it over, around September I upgraded my GPT subscription to the $200 tier and started using it for work. Plenty of colleagues around me were already doing the same, which is why I switched too.&lt;/p>
 &lt;p>When I first switched, the model was still around GPT 5.6, and I didn't even know back then whether SOL existed. But once I was on a personal subscription, the good part really wasn't just having more usage. It was saying goodbye to queues and dropped sessions for good, and being able to turn on Fast mode. That fast, steady experience is something the internal tools simply can't match.&lt;/p>
@@ -237,127 +243,4 @@ With AI assistance, going from idea to a usable version is practically effortles
 &lt;h2 id="in-the-right-situation-though-it-really-is-fast">In the right situation, though, it really is fast&lt;/h2>
 &lt;p>For all my complaints, it's not useless. Today I used OneNote to write up my Spring Festival review, over 1,000 characters. Typing that by hand would've taken at least 30 or 40 minutes; speaking it took only about ten.&lt;/p>
 &lt;p>Putting the two side by side makes the boundary pretty clear: for longer, looser writing like diaries or reflections where precision doesn't matter as much, voice input works great, since you can just dump everything out of your head and let AI clean up the typos and phrasing. Once mixed Chinese-English text, proper nouns, or careful step-by-step thinking get involved, typing is still the safer choice for now.&lt;/p>
-&lt;p>Looking back at the issues I ran into, shaky recognition, no real-time display, and over-eager AI edits are mostly a matter of the tools and models still maturing, and they should improve over time (for example, once voiceprint recognition is good enough to lock onto just my voice and filter out background noise). Being picky about the setting is more of a physical limit, same as sending voice messages on WeChat, so there's only so much you can do about that. I'll keep using it for a while longer and see if better tools come along.&lt;/p></description><category domain="https://scottyeung.top/en/posts/">posts</category><category domain="https://scottyeung.top/en/tags/AI/">AI</category><category domain="https://scottyeung.top/en/tags/tools/">tools</category><category domain="https://scottyeung.top/en/tags/rant/">rant</category></item><item><title>Superpower Agent Skills in Gemini</title><link>https://scottyeung.top/en/2026/superpower-skills-gemini/</link><guid isPermaLink="true">https://scottyeung.top/en/2026/superpower-skills-gemini/</guid><pubDate>Wed, 18 Feb 2026 00:42:07 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>While using Claude Code, the Skills suite provided by &lt;a href="https://github.com/obra/superpowers">superpowers&lt;/a> has been incredibly useful, especially Brainstorming, Writing-plans, and Executing-plans. After using these skills, you can clearly feel that the AI works more methodically with significantly improved logic.&lt;/p>
-&lt;p>Recently, I've also been researching code Agent CLI tools beyond Claude Code. Since I have a Gemini subscription, I decided to try out Google's official CLI tool. Although Gemini CLI also supports Agent Skills, there are some differences in command formats and rule details compared to Claude. Currently, the official &lt;a href="https://github.com/obra/superpowers">superpowers&lt;/a> doesn't formally support Gemini (though I noticed there seems to be a related branch in development in the issue list).&lt;/p>
-&lt;p>Rather than waiting passively, I decided to take matters into my own hands. So I decided to use Claude Code as a blueprint and migrate to create a Gemini version of &lt;code>superpowers&lt;/code>.&lt;/p>
-&lt;p>The project repository is now open source: &lt;a href="https://github.com/yeung66/gemini-superpowers">gemini-superpowers&lt;/a>&lt;/p>
-&lt;p>If you'd like to try it out, you can quickly install it with the following command:&lt;/p>
-&lt;div class="highlight">&lt;div class="chroma">
-&lt;table class="lntable">&lt;tr>&lt;td class="lntd">
-&lt;pre tabindex="0" class="chroma">&lt;code>&lt;span class="lnt">1
-&lt;/span>&lt;/code>&lt;/pre>&lt;/td>
-&lt;td class="lntd">
-&lt;pre tabindex="0" class="chroma">&lt;code class="language-bash" data-lang="bash">&lt;span class="line">&lt;span class="cl">gemini skills install https://github.com/yeung66/gemini-superpowers.git --path skills
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/td>&lt;/tr>&lt;/table>
-&lt;/div>
-&lt;/div>&lt;h2 id="core-migration-content">Core Migration Content&lt;/h2>
-&lt;p>This migration mainly involved two parts of work: aligning tool names (Tools) and mapping core terminology (Terminology) to ensure Gemini can correctly understand and execute the original Agent logic.&lt;/p>
-&lt;h3 id="1-tools-mapping">1. Tools Mapping&lt;/h3>
-&lt;p>We need to convert Claude Code's tool commands to equivalent commands that Gemini CLI can recognize:&lt;/p>
-&lt;table>
-&lt;thead>
-&lt;tr>
-&lt;th>Claude Code&lt;/th>
-&lt;th>Gemini CLI&lt;/th>
-&lt;th>Handling Method&lt;/th>
-&lt;/tr>
-&lt;/thead>
-&lt;tbody>
-&lt;tr>
-&lt;td>&lt;code>Task&lt;/code> (subagent dispatch)&lt;/td>
-&lt;td>Process description&lt;/td>
-&lt;td>Change to &amp;quot;step-by-step execution&amp;quot; or &amp;quot;process tasks one by one&amp;quot;&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>TaskCreate&lt;/code>/&lt;code>TaskUpdate&lt;/code>/&lt;code>TaskList&lt;/code>/&lt;code>TaskGet&lt;/code>&lt;/td>
-&lt;td>&lt;code>write_todos&lt;/code>&lt;/td>
-&lt;td>Direct replacement&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>TodoWrite&lt;/code>&lt;/td>
-&lt;td>&lt;code>write_todos&lt;/code>&lt;/td>
-&lt;td>Direct replacement&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>Skill&lt;/code> tool&lt;/td>
-&lt;td>&lt;code>@skill-name&lt;/code> or direct reference&lt;/td>
-&lt;td>Adapt to Gemini syntax&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>Read&lt;/code>&lt;/td>
-&lt;td>&lt;code>ReadFile&lt;/code>&lt;/td>
-&lt;td>Direct replacement&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>Edit&lt;/code>&lt;/td>
-&lt;td>&lt;code>Edit&lt;/code>&lt;/td>
-&lt;td>No change&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>Write&lt;/code>&lt;/td>
-&lt;td>&lt;code>WriteFile&lt;/code>&lt;/td>
-&lt;td>Direct replacement&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>Bash&lt;/code>&lt;/td>
-&lt;td>&lt;code>Shell&lt;/code>&lt;/td>
-&lt;td>Direct replacement&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>Glob&lt;/code>&lt;/td>
-&lt;td>&lt;code>FindFiles&lt;/code>&lt;/td>
-&lt;td>Direct replacement&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>Grep&lt;/code>&lt;/td>
-&lt;td>&lt;code>SearchText&lt;/code>&lt;/td>
-&lt;td>Direct replacement&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>WebFetch&lt;/code>&lt;/td>
-&lt;td>&lt;code>WebFetch&lt;/code>&lt;/td>
-&lt;td>No change&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>WebSearch&lt;/code>&lt;/td>
-&lt;td>&lt;code>GoogleSearch&lt;/code>&lt;/td>
-&lt;td>Direct replacement&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>AskUserQuestion&lt;/code>&lt;/td>
-&lt;td>&lt;code>ask_user&lt;/code>&lt;/td>
-&lt;td>Direct replacement&lt;/td>
-&lt;/tr>
-&lt;/tbody>
-&lt;/table>
-&lt;h3 id="2-terminology-mapping">2. Terminology Mapping&lt;/h3>
-&lt;p>To make the prompts more suitable for Gemini's context, some terms were also localized accordingly:&lt;/p>
-&lt;table>
-&lt;thead>
-&lt;tr>
-&lt;th>Claude Code&lt;/th>
-&lt;th>Gemini CLI&lt;/th>
-&lt;/tr>
-&lt;/thead>
-&lt;tbody>
-&lt;tr>
-&lt;td>&lt;code>your human partner&lt;/code>&lt;/td>
-&lt;td>&lt;code>the user&lt;/code>&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>CLAUDE.md&lt;/code>&lt;/td>
-&lt;td>&lt;code>GEMINI.md&lt;/code>&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>~/.claude/skills&lt;/code>&lt;/td>
-&lt;td>&lt;code>~/.gemini/skills&lt;/code>&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;code>superpowers:skill-name&lt;/code>&lt;/td>
-&lt;td>&lt;code>skill-name&lt;/code> (remove prefix)&lt;/td>
-&lt;/tr>
-&lt;/tbody>
-&lt;/table>
-&lt;h2 id="usage-results">Usage Results&lt;/h2>
-&lt;p>After the migration was completed, these Skills can be perfectly loaded in Gemini CLI. In actual conversations, Gemini can accurately identify my development intentions and automatically invoke the corresponding tools to assist with work. The experience is basically consistent with &lt;code>superpowers&lt;/code> on Claude Code.&lt;/p>
-&lt;p>If you're also a Gemini user, feel free to try it out and provide feedback!&lt;/p></description><category domain="https://scottyeung.top/en/posts/">posts</category><category domain="https://scottyeung.top/en/tags/AI/">AI</category><category domain="https://scottyeung.top/en/tags/tools/">tools</category></item></channel></rss>
+&lt;p>Looking back at the issues I ran into, shaky recognition, no real-time display, and over-eager AI edits are mostly a matter of the tools and models still maturing, and they should improve over time (for example, once voiceprint recognition is good enough to lock onto just my voice and filter out background noise). Being picky about the setting is more of a physical limit, same as sending voice messages on WeChat, so there's only so much you can do about that. I'll keep using it for a while longer and see if better tools come along.&lt;/p></description><category domain="https://scottyeung.top/en/posts/">posts</category><category domain="https://scottyeung.top/en/tags/AI/">AI</category><category domain="https://scottyeung.top/en/tags/tools/">tools</category><category domain="https://scottyeung.top/en/tags/rant/">rant</category></item></channel></rss>
