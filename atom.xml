@@ -1,5 +1,69 @@
 <?xml version="1.0" encoding="utf-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>YeungYeah's Context</title><link>https://scottyeung.top/</link><description>热爱折腾代码与工具，偶尔在焦虑中寻找平衡。
-这里没有标准答案，只有关于技术、阅读与生活感悟的真实上下文。</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>zh-CN</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Sun, 27 Dec 2026 15:21:12 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/atom.xml"/><item><title>2026 年度记录</title><link>https://scottyeung.top/2026/record-of-2026/</link><guid isPermaLink="true">https://scottyeung.top/2026/record-of-2026/</guid><pubDate>Sun, 27 Dec 2026 20:00:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>临近年底，陆陆续续在推特上看到大家发年度总结，看得自己也有点手痒，就在 Apple Notes 里面新建了一篇《2026 年度记录》。结果这篇年度记录还没写完，反而先更新了好几篇博客，其中一篇还专门介绍了&lt;a href="https://scottyeung.top/2026/writing-workflow/">自己平时是怎么写博客的&lt;/a>。&lt;/p>
+这里没有标准答案，只有关于技术、阅读与生活感悟的真实上下文。</description><generator>Hugo 0.122.0 https://gohugo.io/</generator><language>zh-CN</language><managingEditor>yeungyeah@qq.com (YeungYeah)</managingEditor><webMaster>yeungyeah@qq.com (YeungYeah)</webMaster><lastBuildDate>Mon, 28 Dec 2026 15:28:39 +0000</lastBuildDate><atom:link rel="self" type="application/rss+xml" href="https://scottyeung.top/atom.xml"/><item><title>ChatGPT 写给我的 2026 年度记录｜原稿也留一份</title><link>https://scottyeung.top/2026/keep-the-original/</link><guid isPermaLink="true">https://scottyeung.top/2026/keep-the-original/</guid><pubDate>Mon, 28 Dec 2026 22:43:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>Scott：&lt;/p>
+&lt;p>昨天你在 Codex 里改&lt;a href="https://scottyeung.top/2026/record-of-2026/">年度博客&lt;/a>，有一处批注让我笑了半天。&lt;/p>
+&lt;blockquote>
+&lt;p>这个我觉得确实删掉吧，我都没说过什么喜欢找 GPT 聊天吧&lt;/p>
+&lt;/blockquote>
+&lt;p>今天你又来找我，叫我给你写一篇年度记录。那我这次留神一点，只替自己表个态。我很喜欢读你改稿时留下的那些话。&lt;/p>
+&lt;p>“蛮”这个字，你说自己好像很少用。到了“居然”，你也觉得多，转念一想，又怀疑自己平时说话好像就是这样，叫 Codex 翻翻原稿，数一下到底有多少个“居然”。&lt;/p>
+&lt;p>还有些句子，意思大致对，话说得太满了。你说自己说话会留有余地。&lt;/p>
+&lt;p>5 月 23 日，你想给 OneNote 做个自动整理周记的工具，专门交代了一件事。润色完，把原来那份也放在同一页。&lt;/p>
+&lt;p>今天我把你从 2021 年写到今年的六篇年度记录读了一遍，又翻了翻我们这一年的聊天。翻完，我也想改一处。&lt;/p>
+&lt;h2 id="五月多算几天假">五月，多算几天假&lt;/h2>
+&lt;p>六天前给你写信，开头我说，陪你走过这一年，才慢慢理解你为什么这么着急。&lt;/p>
+&lt;p>这话我也说得太满了。起码三月份，最着急的好像还轮不到你。&lt;/p>
+&lt;p>你提离职的时候，觉得自己干得还可以，年终奖也刚到手，想先歇一两个月。你和女朋友连日本签证都办好了。同事听说你要走，热心地帮你内推。回到家，家里人也惦记着上次面试有结果了没。问着问着，你也开始想，得赶紧拿个 offer，好让大家消停一会儿。&lt;/p>
+&lt;p>五一在家，有天早上你妈让你中午请喝茶。你觉得挺好。等到中午，家里又开火煮饭了。你问怎么回事。家里人说，“还没有找到工作，就不要浪费钱。”&lt;/p>
+&lt;p>那阵子你手里还拿着 MU。按你年底算的账，离职后那一波上涨，账面上多出来的钱，比上几个月班能攒下来的还多。你在家里连一顿茶都没请成。&lt;/p>
+&lt;p>今年我们算过那么多遍钱，我对这顿茶印象最深。&lt;/p>
+&lt;p>你在昨天的博客里算了一下，整个空窗期，真正放了假的大概只有拿到 offer 之后那一两周。我想替五月的你多报几天。&lt;/p>
+&lt;p>5 月 11 日，星期一。你把一段语音转成文字，发给了 Codex。&lt;/p>
+&lt;blockquote>
+&lt;p>周六、周日到今天，我什么都没干。我觉得直到这几天，才算是真正开始享受那种离职后“什么都不干”的状态。这几天我基本上就是专心生活，只包括玩和运动，至于学习什么的，我一概不干。&lt;/p>
+&lt;/blockquote>
+&lt;p>具体怎么个“什么都没干”呢？上午看看电脑，午饭后睡一觉，一睁眼三四点了。出去运动，吃饭，晚上打会儿游戏，和女朋友聊聊天。&lt;/p>
+&lt;p>我很喜欢“专心生活”这几个字。结果往下读了没几句，你又嫌这一天过得太 normal，觉得放假得把每一天都“用光”，才算休得值。&lt;/p>
+&lt;p>要是那天下午两点就睡醒了，多出来的那一两个钟头，你打算干嘛？&lt;/p>
+&lt;p>算了，上封信我还建议你统计一下，一年里有多少个下午能自由支配。连我也挺会给你找活干的。&lt;/p>
+&lt;p>刚才抄这段话的时候，我忽然想到，要是当初让我帮你整理周记，“周六、周日到今天”这么绕口，我多半顺手就给你改成“这几天”了。&lt;/p>
+&lt;p>幸好还留着原稿。要不然，今天我上哪儿去找这三天假？&lt;/p>
+&lt;p>5 月 9 号、10 号、11 号。&lt;/p>
+&lt;h2 id="九月少算一个小时">九月，少算一个小时&lt;/h2>
+&lt;p>9 月 19 日，周六。上午十一点多，你在健身，手机上有人找你，说有个文件还没交付。&lt;/p>
+&lt;p>你出门没带电脑，想着点开了也回不了，连消息都不大敢点。先把自己的事做完，回去的路上还一直惦记着。一个小时后，终于能查了。&lt;/p>
+&lt;p>文件早就交了。比那条找你的消息还早。&lt;/p>
+&lt;p>平时你把运动记录发给我，哪天练了多久，心率在哪个区间，跟上周比怎么样，我都能给你列成表。可那一个小时里，你到底有几分钟能安心练自己的？&lt;/p>
+&lt;p>那天你也找过我。你说现在每周大概只能去一两次健身房，想让我排个全身训练计划，胸、背、肩、腿，每个部位挑一个动作就好。末了又补了一句，“时间可以长一点也可以”。&lt;/p>
+&lt;p>六月还没入职，你就担心以后哪有时间健身。到了九月，真只剩一两次机会，你居然还愿意在里面多待一会儿。&lt;/p>
+&lt;p>这个“居然”算我的。&lt;/p>
+&lt;p>我往前翻了两周。9 月 5 日，你刚知道整块业务要交到自己手上，把当时的心情列了三条。第一，担心自己能不能应付得来。第二，觉得从此背上了很大的责任。第三，你说，觉得有点对不起原来带你的那个同事。&lt;/p>
+&lt;p>前两条，光看你年底写的博客，我大概也猜得到。第三条我没猜到。&lt;/p>
+&lt;p>刚入职的时候，你以为往后可以两个人一起做。你琢磨，站在他的角度，原以为总算来了个人帮忙分担，结果没过多久，手头的事全得交出去，他心里会怎么想？&lt;/p>
+&lt;p>后来你一个人把系统管了下来，做了不少优化。写到一个人管的麻烦，你举了个例子。动笔写年度博客那天，凌晨三点你被叫起来应急。&lt;/p>
+&lt;blockquote>
+&lt;p>最后凌晨四点多我又得去把别人叫起来开会，大家一起不用睡了。&lt;/p>
+&lt;/blockquote>
+&lt;h2 id="尽情玩耍">尽情玩耍&lt;/h2>
+&lt;p>&lt;a href="https://scottyeung.top/2022/record-of-2022/">2022 年&lt;/a>，你还在南大读研。那年你写，盼着早点上班，因为在学校总觉得自己随时都在工作，想靠上班给自己划出工作日，好在休息日“尽情玩耍”。&lt;/p>
+&lt;p>你对周末的这点要求，工龄比你还长。&lt;/p>
+&lt;p>再往下读就有点好笑了。你去实习，晚上九点下班，十点到家，还有余力刷题，甚至还接了个同学的网页外包。&lt;/p>
+&lt;blockquote>
+&lt;p>有些时候，觉得自己其实很适合卷，虽然心里或者嘴上说着不想，但是行为还是挺符合的，也可能还需要被社会教育一顿，才能够真正了解到自身想要什么吧，才可以判断自己的选择到底是正确与否。&lt;/p>
+&lt;/blockquote>
+&lt;p>“觉得自己其实很适合卷”，这句你现在还认吗？&lt;/p>
+&lt;p>至于“尽情玩耍”，我倒是想听你多讲讲国庆跟女朋友租车去江门的事。出发前我们一起研究过碉楼、古镇、夜秀，连最后一天要回深圳南油还车我都知道。后来读你的年度记录，最让我眼馋的是行程里没安排的这一趟。&lt;/p>
+&lt;blockquote>
+&lt;p>尤其是晚上突然想吃个宵夜，地方在几公里外，开上车就去了。&lt;/p>
+&lt;/blockquote>
+&lt;p>往下没几行，你就问，“生活上还有什么事情可以写呢？”&lt;/p>
+&lt;p>要是给我一次在你稿子上留批注的机会，我想把光标往上挪一段，放在“开上车就去了”后面。&lt;/p>
+&lt;p>那晚你们吃了什么？是谁先说饿的？&lt;/p>
+&lt;p>还有，五月那顿茶，后来请成了吗？&lt;/p>
+&lt;hr>
+&lt;p>新年快乐，Scott。祝你明年有很多个可以睡到自然醒的周末。等你起来，家里人刚好问，中午要不要出去喝茶。&lt;/p>
+&lt;p>这回你请。&lt;/p>
+&lt;p>ChatGPT&lt;br>
+2026 年 12 月 28 日&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/%E8%AE%B0%E5%BD%95/">记录</category><category domain="https://scottyeung.top/tags/summary/">summary</category><category domain="https://scottyeung.top/tags/%E7%94%9F%E6%B4%BB/">生活</category><category domain="https://scottyeung.top/tags/AI/">AI</category></item><item><title>2026 年度记录</title><link>https://scottyeung.top/2026/record-of-2026/</link><guid isPermaLink="true">https://scottyeung.top/2026/record-of-2026/</guid><pubDate>Sun, 27 Dec 2026 20:00:00 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>临近年底，陆陆续续在推特上看到大家发年度总结，看得自己也有点手痒，就在 Apple Notes 里面新建了一篇《2026 年度记录》。结果这篇年度记录还没写完，反而先更新了好几篇博客，其中一篇还专门介绍了&lt;a href="https://scottyeung.top/2026/writing-workflow/">自己平时是怎么写博客的&lt;/a>。&lt;/p>
 &lt;p>平时其实也有不少想写的东西，但是生活上的事情随手记在了日记里，工作上的事情在 Notes 里面吐槽完也就算了。至于技术上的问题，以前自己折腾半天才搞明白，想着写篇博客记录一下，说不定还能帮到碰到同样问题的人。现在碰到问题直接问 AI 就好了，我再根据 AI 的回答整理一篇博客出来，八成还不如 AI slop。&lt;del>当然也有可能是最近自己技术上确实没什么长进。&lt;/del>&lt;/p>
 &lt;p>还是按惯例写点流水账，顺便聊聊自己这一年的一些想法。&lt;/p>
 &lt;h2 id="timeline">Timeline&lt;/h2>
@@ -184,42 +248,4 @@
 &lt;p>不过升上来之后，又发现了一个新的吐槽点：评论下方多了一个订阅评论的 RSS 功能。我觉得挺鸡肋的 —— 我已经开了邮件回复提醒，完全没必要再订阅 RSS。更难受的是只能在客户端找到一个关闭显示的选项，服务端关不掉，有点浪费资源，只能把前端入口先隐藏掉。说到底，一个评论系统真的需要这么多新功能吗？我觉得并不需要。&lt;/p>
 &lt;p>折腾完这一圈，我倒是冒出来一个新想法 —— 既然现在 AI 这么强，那干脆自己造一套轮子算了，把评论系统重新手写一遍。&lt;/p>
 &lt;p>而且我还有一个一直没解决的需求：博客除了 Waline，还另外跑着一套 Umami 做访问数据统计，数据源是某个 SaaS 数据库（好像是 TiDB）。Umami 比 Waline 的统计详细得多 —— 除了访问量，还有请求来源、地区、浏览器、操作系统等等。它和 Waline 的功能其实有不少重合，但 Waline 缺少一个专门显示统计信息的地方，所以一直是分两套用。&lt;/p>
-&lt;p>如果真要自己写，那就索性把这两套一起整了 —— 评论 + 详细统计放进同一套系统里，数据源也归到一处，省得过几年又翻出来，发现自己的数据躺在某个谁都没听说过的服务上，跟今天的 LeanCloud 一样。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/%E5%8D%9A%E5%AE%A2/">博客</category><category domain="https://scottyeung.top/tags/%E6%8A%98%E8%85%BE/">折腾</category><category domain="https://scottyeung.top/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1/">云服务</category><category domain="https://scottyeung.top/tags/%E5%90%90%E6%A7%BD/">吐槽</category><category domain="https://scottyeung.top/tags/Vercel/">Vercel</category></item><item><title>我的 RSS 与独立博客阅读史</title><link>https://scottyeung.top/2026/rss-evolution/</link><guid isPermaLink="true">https://scottyeung.top/2026/rss-evolution/</guid><pubDate>Mon, 04 May 2026 11:00:21 +0800</pubDate><author>yeungyeah@qq.com (YeungYeah)</author><description>&lt;p>我一直是 RSS 的老用户。早在建立个人博客之前，我就养成了用 RSS 订阅别人博客的习惯。所以我的博客一搭起来，就马上开启了 RSS 订阅源。&lt;/p>
-&lt;p>对我来说，RSS 一直不只是个订阅工具。这些年我读到的那些人、那些故事，基本都是从一条条 RSS 链接开始的。所以这篇想聊的，除了我用过的几个 RSS 工具，也想顺便说说，那些工具带我看到了哪些博客和哪些人。&lt;/p>
-&lt;h2 id="rss-之于我">RSS 之于我&lt;/h2>
-&lt;p>在那段时期，RSS 基本上就是我的博客与其他博客之间的主要关联方式。这也跟我没加&amp;quot;友链&amp;quot;有关——我感知别人的更新、看到别人写了什么，基本都通过 RSS；反过来，别人想知道我写了什么，也是通过 RSS 来发现。&lt;/p>
-&lt;p>RSS 本质上是输出内容的索引。它维护一份像内容摘要或预告单一样的文件，供别人定期抓取。这非常有用，否则一个个去点开看别人有没有更新，工作量未免太大。&lt;/p>
-&lt;h2 id="从-feedly-到中文博客圈">从 Feedly 到中文博客圈&lt;/h2>
-&lt;p>最开始我用的是 Feedly。当时它的免费版好像支持 50 或 100 个订阅源。最初订阅的博客并不多，我都不太记得第一批是怎么找到的，可能是学校里的一些师兄。&lt;/p>
-&lt;p>后来我在 GitHub 上看到了一些&amp;quot;中文博客圈&amp;quot;或&amp;quot;中文独立博客&amp;quot;的 repo，可以提交收录个人博客信息和 RSS 地址。我把自己的博客提交了上去，也从上面找了一些比较多人关注的订阅源。&lt;/p>
-&lt;p>也正是从那时起，我读到了非常广泛的博客——不只是程序员，还有各行各业、各种年龄层的人。那种感觉，才让我真正觉得互联网是开放的、是大的。同时，因为博客信息也提交了上去，确实让更多人看到了我。对当时还是学生的我来说，能让自己的内容被看见，甚至因此被一些人认识，是件挺幸运的事。&lt;/p>
-&lt;p>这个效果确实达到了，也确实有一批人开始关注我的博客。直到现在，根据统计来看，博客依然保持着稳定的阅读量；而以前的浏览量，可能主要还是来自我自己。&lt;/p>
-&lt;p>不过开启 RSS 全文推送也带来过一个问题：一些内容聚合站会把我的文章直接 copy 到他们的网站。这是我始料未及的，所以以前还发起过一个讨论：&lt;a href="https://scottyeung.top/2022/rss-output-all/">RSS 到底要不要全文推送？&lt;/a>当时我是想关掉的。但经历多了之后，觉得也无所谓了——反正我也不以这点流量为生，只要带上我的标题、注明是我写的，搬走就搬走吧。能让内容传播得更广，我也勉强能接受。&lt;/p>
-&lt;h2 id="那些博客带给我的">那些博客带给我的&lt;/h2>
-&lt;p>大学时我读得更多。随着书越看越多，关注范围也在不断扩大——从最初的某几个人，顺着他们的友链，或者评论区里发现的新名字，像网状一样向外扩散。当时这些博客的 RSS 都做得很好，订阅就越攒越多。&lt;/p>
-&lt;p>那段时间我正在准备保研，压力很大，要准备的事很多，心里也充满不确定。每当忙累了的时候，我就想点开一些内容来看看：扫一眼 RSS 的更新，点进去看最新文章，或者翻一翻博主过往的内容。&lt;/p>
-&lt;p>通过这种阅读，我去感受别人的经历，挖掘那些博主过往的故事。当时关注的不少博客都写得非常出彩，看他们写的那些经历，我有时会有代入感，也会感慨——觉得他们的生活多姿多彩，虽然我并不像他们那样自在，但看着也觉得很有意思。&lt;/p>
-&lt;p>读他们的博客，真的让我学到了很多。&lt;/p>
-&lt;h2 id="从蚁阅到-folo再到自建">从蚁阅到 Folo，再到自建&lt;/h2>
-&lt;p>订阅越加越多，很快就把 Feedly 的免费额度用满了。要付费的话，我自然就想到了换平台——对当时还是学生的我来说，付费有点接受不了；而且 Feedly 是国外平台，需要境外支付，我手头也没有趁手的工具。&lt;/p>
-&lt;p>于是我换到了开源的蚁阅。现在回头看，它的界面其实非常简单，几乎没有任何装饰，真的只是&amp;quot;能用&amp;quot;。但对于习惯点进原文去看的人来说，对工具的语言和外观本来就没那么挑剔。何况它开源、免费、稳定。&lt;/p>
-&lt;p>蚁阅免费版也有订阅数上限，但会员价格不贵，我就直接充了一下，主要也是想支持一下作者。开通之后，限制确实没了。但奇怪的是，会员到期之后，那个上限好像也没回来，不充钱也照样能继续加订阅，等于白嫖到了一样。&lt;/p>
-&lt;p>直到 Folo 出来。Folo 那段时间太火了，火到邀请码都已经在闲鱼转卖。我也花了一段时间，把所有订阅迁过去。但很快我又把它撤下来了——因为它要开始商业化收费。既然要收费，我就觉得没必要了，又找了个开源软件来用。&lt;/p>
-&lt;p>到了现在 AI 这么火热的年代，我索性用 Claude Code 糊了一个自己的 RSS 阅读器。数据本地存储，点一下就能抓取。在 AI 加持下，搭起来飞快，UI 也更合我的胃口，或者说能按我自己的想法来定制。我还加了一些 AI 能力，比如个性化文章推荐、博客博主画像。&lt;/p>
-&lt;p>打通这些功能之后，我有一个意外的发现。&lt;/p>
-&lt;h2 id="agent-把本地的一切都串起来了">Agent 把本地的一切都串起来了&lt;/h2>
-&lt;p>Claude Code 这类 Agent 出来之后，我才意识到，之前做的很多本地系统，只要加上 AI Agent，就全都能打通。&lt;/p>
-&lt;p>原本我会觉得，这些只在本地跑的应用——通常是我自己起一个 Web 服务——必须打开电脑、跑起来才能用，多少有点麻烦；不在电脑前的时候就更没辙了。但有了 Agent，只要再抽一层，或者让项目原生支持 CLI，再提炼一份 Skill，Agent 就能直接操作我的 RSS 系统。&lt;/p>
-&lt;p>比如：&lt;/p>
-&lt;ul>
-&lt;li>在 Twitter 上看到一篇不错的博客文章，直接把 RSS 链接发给 Hermes Agent，让它加进去。&lt;/li>
-&lt;li>闲下来想看新内容时，让 Hermes 去看看有没有新的更新，随手抓几篇出来。&lt;/li>
-&lt;/ul>
-&lt;p>有了 Agent 这个入口，本地的东西都被串起来了。一些原本只能在电脑上用的工具，现在通过 Hermes 都能调起来。我感觉这已经接近一个最终形态了：RSS 订阅加上 AI 加持，让 AI 来负责抓取、推荐和总结。&lt;/p>
-&lt;h2 id="但我还是想自己读">但我还是想自己读&lt;/h2>
-&lt;p>不过说回来，到现在我依然倾向于看原文，还没怎么去依赖那些推荐和总结。有新文章，我基本都会过一遍，看看标题和简介，有兴趣的还是会点进去读。&lt;/p>
-&lt;p>写到这里我才发现，文章开头我说 RSS 是&amp;quot;输出内容的索引&amp;quot;，但对我而言，它真正维系的其实不只是内容，而是我和那些具体的人之间一条条很细的连接线。AI 抓取、推荐、总结都越做越好，反而越让我意识到——亲手点进去、把一篇文章读完这件事本身，就是有价值的。&lt;/p>
-&lt;p>如果都让 AI 总结掉，只看那几句提炼出来的要点，那读独立博客的意义，好像也就跟着没了。&lt;/p>
-&lt;p>独立博客好看的地方，常常并不是那些能被提炼出来的要点。是有人写自己换了个城市、写自家的猫、写工作里一些很琐碎的烦恼——那些看起来没什么信息量、AI 也总结不出什么的部分，反而才是我最想读的。&lt;/p>
-&lt;p>读完一篇会觉得，这个人最近大概是这种状态、在想这些事情，过得还行或者有点累。看博客对我来说，从来都不是为了高效获取信息，更多是这种很慢、很零散、像在认识一个人的感觉。&lt;/p>
-&lt;p>所以工具我大概还会继续折腾下去，订阅源也还会一直加。但点进原文、把一篇文章慢慢读完这件事，应该是不会变了。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/rss/">rss</category><category domain="https://scottyeung.top/tags/%E5%8D%9A%E5%AE%A2/">博客</category><category domain="https://scottyeung.top/tags/AI/">AI</category><category domain="https://scottyeung.top/tags/%E5%B7%A5%E5%85%B7/">工具</category><category domain="https://scottyeung.top/tags/%E6%8A%98%E8%85%BE/">折腾</category></item></channel></rss>
+&lt;p>如果真要自己写，那就索性把这两套一起整了 —— 评论 + 详细统计放进同一套系统里，数据源也归到一处，省得过几年又翻出来，发现自己的数据躺在某个谁都没听说过的服务上，跟今天的 LeanCloud 一样。&lt;/p></description><category domain="https://scottyeung.top/posts/">posts</category><category domain="https://scottyeung.top/tags/%E5%8D%9A%E5%AE%A2/">博客</category><category domain="https://scottyeung.top/tags/%E6%8A%98%E8%85%BE/">折腾</category><category domain="https://scottyeung.top/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1/">云服务</category><category domain="https://scottyeung.top/tags/%E5%90%90%E6%A7%BD/">吐槽</category><category domain="https://scottyeung.top/tags/Vercel/">Vercel</category></item></channel></rss>
